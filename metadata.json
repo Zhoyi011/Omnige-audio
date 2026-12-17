@@ -1,0 +1,6 @@
+{
+  "name": "Audio Stream Resolver",
+  "description": "Standalone Next.js App Router backend service for resolving direct audio stream URLs for mobile apps, deployable on Render.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
